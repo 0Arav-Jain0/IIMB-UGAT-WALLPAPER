@@ -66,22 +66,22 @@
 
   .header {
     text-align: center;
-    margin-bottom: 56px;
+    margin-bottom: 90px;
   }
 
   .eyebrow {
     font-family: 'Space Mono', monospace;
-    font-size: 13px;
-    letter-spacing: 7px;
+    font-size: 28px;
+    letter-spacing: 14px;
     color: #254033;
     text-transform: uppercase;
-    margin-bottom: 10px;
+    margin-bottom: 18px;
   }
 
   .title {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 108px;
-    letter-spacing: 8px;
+    font-size: 220px;
+    letter-spacing: 18px;
     color: #ddeee3;
     line-height: 1;
     text-shadow: 0 0 80px rgba(52,211,120,0.07), 0 0 200px rgba(52,211,120,0.04);
@@ -140,60 +140,60 @@
   }
 
   .footer {
-    margin-top: 56px;
+    margin-top: 90px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 28px;
+    gap: 48px;
   }
 
   .stats {
     display: flex;
     align-items: center;
-    gap: 56px;
+    gap: 100px;
   }
 
   .stat {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5px;
+    gap: 8px;
   }
 
   .stat-num {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 72px;
+    font-size: 140px;
     line-height: 1;
-    letter-spacing: 3px;
+    letter-spacing: 6px;
   }
 
   .stat-num.n-past { color: #7ec9b8; }
   .stat-num.n-left { color: #0fb899; text-shadow: 0 0 36px rgba(15,184,153,0.45); }
 
   .stat-lbl {
-    font-size: 10px;
-    letter-spacing: 5px;
+    font-size: 20px;
+    letter-spacing: 10px;
     text-transform: uppercase;
     color: #254033;
   }
 
   .stat-sub {
-    font-size: 10px;
-    letter-spacing: 4px;
+    font-size: 18px;
+    letter-spacing: 8px;
     color: #1e3329;
-    margin-top: 2px;
+    margin-top: 4px;
     text-transform: uppercase;
   }
 
   .vline {
     width: 1px;
-    height: 64px;
+    height: 120px;
     background: linear-gradient(to bottom, transparent, #253d30, transparent);
   }
 
   .progress-track {
-    width: 860px;
-    height: 3px;
+    width: 1600px;
+    height: 5px;
     background: #111a14;
     border-radius: 2px;
     overflow: hidden;
@@ -209,13 +209,13 @@
   .progress-labels {
     display: flex;
     justify-content: space-between;
-    width: 860px;
-    margin-top: 10px;
+    width: 1600px;
+    margin-top: 16px;
   }
 
   .progress-labels span {
-    font-size: 10px;
-    letter-spacing: 4px;
+    font-size: 20px;
+    letter-spacing: 8px;
     text-transform: uppercase;
     color: #254033;
   }
@@ -223,8 +223,8 @@
   .progress-labels .pct { color: #0d8a72; }
 
   .datestamp {
-    font-size: 11px;
-    letter-spacing: 5px;
+    font-size: 20px;
+    letter-spacing: 10px;
     color: #1a2e22;
     text-transform: uppercase;
     margin-top: 4px;
@@ -238,7 +238,7 @@
        ║  For VIDEO: set src="path/to/your-video.mp4"        ║
        ║  For IMAGE: swap <video> with <img src="...">        ║
        ╚══════════════════════════════════════════════════════╝ -->
-  <img class="bg-media" src="your-image.jpg">
+  <video class="bg-media" src="" autoplay loop muted playsinline></video>
   <div class="bg-overlay"></div>
 </div>
 <div class="grain"></div>
